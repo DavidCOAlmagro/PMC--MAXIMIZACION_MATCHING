@@ -1,6 +1,6 @@
 # Emparejamiento de mentores y estudiantes
 
-Programa en Python que hice para el Programa Mentor de la Escuela Superior de
+Prototipo en Python que hice para el Programa Mentor de la Escuela Superior de
 Informática (UCLM). Propone qué mentor le toca a cada estudiante según lo que
 tienen en común.
 
@@ -21,7 +21,7 @@ más alta.
 ## Probarlo
 
 ```sh
-pip install pandas scipy openpyxl
+pip install -r requirements.txt
 python src/main.py
 ```
 
